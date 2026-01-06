@@ -1,0 +1,5 @@
+duckdb
+huggingface_hub
+click
+rich
+pandas
